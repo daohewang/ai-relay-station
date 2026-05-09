@@ -1,0 +1,5 @@
+.omc/
+.playwright-mcp/
+*.png
+!industry_map.png
+pasted_content.txt
